@@ -1,0 +1,8 @@
+# ion-employee
+Ionic2 Employee App
+
+Some useful links:
+
+- [Social Sharing and Deep Linking](https://ionicthemes.com/tutorials/about/ionic2-app-with-socialsharing-and-deeplinking)
+- [Creating Slides](http://blog.ionic.io/creating-slides-in-ionic-2/)
+- [Add Facebook Native Login](https://ionicthemes.com/tutorials/about/ionic2-facebook-login)
