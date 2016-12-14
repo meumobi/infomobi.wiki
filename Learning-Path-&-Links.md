@@ -6,3 +6,4 @@ Some useful links:
 - [Social Sharing and Deep Linking](https://ionicthemes.com/tutorials/about/ionic2-app-with-socialsharing-and-deeplinking)
 - [Creating Slides](http://blog.ionic.io/creating-slides-in-ionic-2/)
 - [Add Facebook Native Login](https://ionicthemes.com/tutorials/about/ionic2-facebook-login)
+- [Parallax header directive](http://www.joshmorony.com/high-performance-parallax-animation-in-ionic-2)
