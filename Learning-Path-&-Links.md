@@ -7,3 +7,6 @@ Some useful links:
 - [Creating Slides](http://blog.ionic.io/creating-slides-in-ionic-2/)
 - [Add Facebook Native Login](https://ionicthemes.com/tutorials/about/ionic2-facebook-login)
 - [Parallax header directive](http://www.joshmorony.com/high-performance-parallax-animation-in-ionic-2)
+
+## Ionic 2 Form Handling & Validation
+https://ionicthemes.com/tutorials/about/ionic2-form-handling-and-validation
