@@ -10,3 +10,6 @@ Some useful links:
 
 ## Ionic 2 Form Handling & Validation
 https://ionicthemes.com/tutorials/about/ionic2-form-handling-and-validation
+
+## Use angular translate to build a multi-language Ionic app
+https://javebratt.com/angular-translate-ionic
