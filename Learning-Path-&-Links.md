@@ -8,6 +8,7 @@ Some useful links:
 - [Add Facebook Native Login](https://ionicthemes.com/tutorials/about/ionic2-facebook-login)
 - [Parallax header directive](http://www.joshmorony.com/high-performance-parallax-animation-in-ionic-2)
 - [Angular 2: How do I register an event listener on document](https://juristr.com/blog/2016/09/ng2-event-registration-document/)
+- [run app in background](http://stackoverflow.com/a/34268273)
 
 ## Ionic 2 Form Handling & Validation
 https://ionicthemes.com/tutorials/about/ionic2-form-handling-and-validation
