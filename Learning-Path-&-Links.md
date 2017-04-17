@@ -10,7 +10,7 @@ Some useful links:
 - [Angular 2: How do I register an event listener on document](https://juristr.com/blog/2016/09/ng2-event-registration-document/)
 - [run app in background](http://stackoverflow.com/a/34268273)
 - [Swipeable Tabs](https://www.joshmorony.com/adding-swipeable-tabs-to-an-ionic-application/)
-  - https://github.com/driftyco/ionic/pull/7185)
+  - https://github.com/driftyco/ionic/pull/7185, https://forum.ionicframework.com/t/ionic-2-swipeable-tabs-are-now-here/84266
 
 ## Ionic 2 Form Handling & Validation
 https://ionicthemes.com/tutorials/about/ionic2-form-handling-and-validation
