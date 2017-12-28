@@ -29,7 +29,7 @@ Technical features:
 
 We'll use a mixed solution for backend: **meumobi + firebase**.
 
-Firebase provides event based mechanisms crucial for some features like posting comments. You create a post and some of your friends start posting comments on that. All of your friends receive the updates instantly on their app. Using it’s API each of our Angular components can subsrcibe to a specific database location and every time an update happens on that location, such as a comment added, all subscribers get the update instantly. 
+Firebase provides event based mechanisms crucial for some features like posting comments. You create a post and some of your friends start posting comments on that. All of your friends receive the updates instantly on their app. Using it’s API each of our Angular components can subscribe to a specific database location and every time an update happens on that location, such as a comment added, all subscribers get the update instantly. 
 
 ## Firebase Cloud Storage
 Firebase also provides a [Cloud Storage](https://firebase.google.com/docs/storage/) to store and serve user-generated content, such as photos or videos.
