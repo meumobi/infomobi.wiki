@@ -42,3 +42,6 @@ meumobi is responsible for:
 - Process Remote Media
 - ImageThumbnailer
 
+## TV
+List all video (mpeg files and youtube streams) from feeds.
+If Project have a m3u8 stream provided by a digital signage, the App integrate it on top of list as a live stream channel.
