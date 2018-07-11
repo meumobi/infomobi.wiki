@@ -57,6 +57,10 @@ Each type uses a different component, so according with the field value we rende
 }
 ```
 
+### Url shortner & tracking open link
+
+Could add params to track open link utm_source, utm_medium, utm_campaign.
+
 ## post-comment
 
 ```
