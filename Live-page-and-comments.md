@@ -1,3 +1,10 @@
+# Comment layout
+
+## Picture
+
+## Title
+
+## Body
 
 # Comment model
 
@@ -10,27 +17,24 @@ export interface Comment {
     published: number,
     modified: number,
     isPublished: boolean
-=>    hidden/show ???
     site_id: number
 }
 ```
 
 ## Picture
-Could be clickable if use.picture, and should lead to user profile.
+Could be clickable if user.picture (live-comment or post-comment for example), and lead to user profile.
 
 ## Title
 
 Except if title equals user.displayName, need to be translated.
 
-## Body
-
 ## Data
-is an Object who keeps the specific information about the comments. On Anniversaries, it contains a list of contacts.
+Is an Object who keeps the specific information about the comments. On Anniversaries for example, it contains a list of contacts.
 
 ## Type
-setting the comment type, {'anniversaries', 'live-comment', 'post-comment','ranking'}
+Setting the comment type, ex.: {'anniversaries', 'live-comment', 'post-comment','ranking'}
 
-Each type use a different component, so according with the field value we render the correctly component. Ex: type=Message => MessageComponent, type=Anniversaries => AnniversariesComponent.
+Each type uses a different component, so according with the field value we render the correctly component. Ex: type=Message => MessageComponent, type=Anniversaries => AnniversariesComponent.
 
 # Comment types
 
@@ -101,4 +105,11 @@ post-comment
 
 Define data for each comment types
 
-/!\ use camel case for firebase fields name and snake case for meumobi fields name
+/!\ use camelCase for firebase fields name and snake_case for meumobi fields name
+
+# Comment controls
+Any comment could be deleted by user.admin or its author
+
+# Comment models
+
+On `./src/models/comment-types/` folder add one file per type (`anniversaries.ts`, `post-comment.ts`, etc.)
