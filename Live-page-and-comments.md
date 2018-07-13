@@ -8,16 +8,27 @@
 
 # Comment model
 
-```
-export interface Comment {  
-    _id: string,
-    type: string
-    data: object, // params for body inner components
-    created: number,
-    published: number,
-    modified: number,
-    isPublished: boolean
-    site_id: number
+```js
+export class Comment {  
+  _id?: string;
+  channel: string;
+  type: string;
+  data?: Object; 
+  created: any;
+  published: any;
+  modified: any;
+  isPublished: boolean;
+  site_id: number;
+
+  constructor(type: string) {
+    this.type = type;
+    this.channel = "live";
+    this.created = firebase.firestore.FieldValue.serverTimestamp();
+    this.published = firebase.firestore.FieldValue.serverTimestamp();
+    this.modified = firebase.firestore.FieldValue.serverTimestamp();
+    this.isPublished = true;
+    this.data = new Object();
+  }
 }
 ```
 
@@ -38,39 +49,11 @@ Each type uses a different component, so according with the field value we rende
 
 # Comment types
 
-## live-comment
+## Message
 
-```
- data = {
-  author: { // OR userProfile ???
-    picture: string
-    displayName: string,
-    id: string
-  }
-  description: string,
-  link?: string // ex.: "https://globoesporte.globo.com/futebol/copa-do-mundo/jogo/11-07-2018/croacia-inglaterra.ghtml"
-  media: [
-    {
-      url: string
-    }
-  ]
-}
-```
-
-### Url shortner & tracking open link
-
-Could add params to track open link utm_source, utm_medium, utm_campaign.
-
-## post-comment
-
-```
-post-comment
-- data = {
-  author: { // OR userProfile ???
-    picture: string
-    displayName: string,
-    id: string
-  }
+```js
+ export interface Message {
+  author: Contact,
   description: string,
   postDetails: {
     title: string,
@@ -84,21 +67,19 @@ post-comment
 }
 ```
 
+### Url shortner & tracking open link
+
+Could add params to track open link utm_source, utm_medium, utm_campaign.
+
 ## anniversaries
 
-```
- data = {
+```js
+export interface Anniversaries {  
   picture: string,
   title: string,
-  users: [
-    {
-      picture: string,
-      displayName: string,
-      id: string
-    }
-  ],
-  [] // OR array of userProfiles ???
-  }
+  contacts: Array<Contact>
+}
+
 ```
 
 ## ranking
