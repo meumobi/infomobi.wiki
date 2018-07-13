@@ -1,0 +1,89 @@
+If you are not familiar with token-based authentication I recommend this [article](https://jvandemo.com/simple-metaphor-to-understand-and-remember-how-token-based-authentication-works/) to easily understand and remember how token-based authentication works.
+
+# Authentication
+## Login Form
+Authentication is achieved with an email address and password. This means implementing a login form where users can enter their credentials.
+
+```
+    <form (ngSubmit)="loginUser(user)" [formGroup]="user" novalidate>
+      <ion-list no-lines>
+        <ion-item>
+          <ion-input type="email" placeholder="Email" formControlName="email"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-input type="password" [placeholder]="'Password' | translate" formControlName="password"></ion-input>
+        </ion-item>
+        <button type="submit" [disabled]="user.invalid" ion-button block round outline color="light">Login</button>
+      </ion-list>
+    </form>
+```
+
+## Login Controller
+The corresponding controller look like this:
+
+```
+constructor(...) {
+    this.user = this.fb.group({
+      email: ['', Validators.compose([Validators.required, EmailValidator.isValid])],
+      password: ['', Validators.compose([Validators.required])]
+    });
+}
+
+loginUser(user) {    
+    this.AuthProvider.loginUser(user.value.email, user.value.password)
+    .then(response => {
+      this.navCtrl.setRoot('HomePage');
+    })
+    .catch (err => {
+      ...
+    })
+}
+```
+
+## API /vistors/login
+Below an example of response of meumobi REST API when authentication succeed:
+
+```
+{
+    "success": true,
+    "token": "14cff39e74468e78494ab0778776d23f3aedca53",
+    "visitor": {
+        "first_name": "John",
+        "last_name": "Smith",
+        "email": "john.smith@meumobi.com",
+        "site": "john.meumobi.com"
+    }
+}
+```
+
+If credentials are wrong the API respond with code 401 and following response:
+
+```
+{"error":"invalid email or password"}
+```
+
+## Authentication service
+
+
+
+# Login persistence
+## Introduction
+We need a mechanism to store the session data we receive from the API, namely the user details (name, email) and token (X-Visitor-Token).
+Because the data will be unique across our entire application, we’ll store it in a service called SessionService.
+
+Session data are saved on local storage for persistence. As long as that informations are present, the user can be considered logged in. And, when a user needs to make a new call to REST API, that token can be used.
+
+## Session Service
+
+```
+TODO
+```
+
+Notice how SessionProvider is not aware of any authentication logic. It’s only responsible for storing session data.
+
+# Sending The User’s Token With API Requests
+
+# Route Restriction
+Protect parts of our application from unauthorized access.
+
+
