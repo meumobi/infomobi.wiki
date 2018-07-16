@@ -40,6 +40,10 @@ loginUser(user) {
 }
 ```
 
+## Authentication service
+
+
+
 ## API /vistors/login
 Below an example of response of meumobi REST API when authentication succeed:
 
@@ -62,24 +66,20 @@ If credentials are wrong the API respond with code 401 and following response:
 {"error":"invalid email or password"}
 ```
 
-## Authentication service
-
-
-
-# Login persistence
+# Authentication persistence
 ## Introduction
-We need a mechanism to store the session data we receive from the API, namely the user details (name, email) and token (X-Visitor-Token).
-Because the data will be unique across our entire application, we’ll store it in a service called SessionService.
+We need a mechanism to store Auth data we receive from the API, namely the user details (name, email) and token (X-Visitor-Token).
+Because the data will be unique across our entire application, we’ll store it in a service called AuthPersistenceService.
 
-Session data are saved on local storage for persistence. As long as that informations are present, the user can be considered logged in. And, when a user needs to make a new call to REST API, that token can be used.
+Auth data are saved on device (Ionic Storgae) for persistence. As long as that informations are present, the user can be considered logged in. And, when a user needs to make a new call to REST API, that token can be used.
 
-## Session Service
+## AuthPersistence Service
 
 ```
 TODO
 ```
 
-Notice how SessionProvider is not aware of any authentication logic. It’s only responsible for storing session data.
+Notice how AuthPersistence Service is not aware of any authentication logic. It’s only responsible for storing Auth data.
 
 # Sending The User’s Token With API Requests
 
