@@ -11,7 +11,8 @@ constructor ItemsComponent (
 ) {}
 ```
 
-# [JavaScript ES6+: var, let, or const?](a single identifier should only be used to represent a single concept)
+# [JavaScript ES6+: var, let, or const?](https://medium.com/javascript-scene/javascript-es6-var-let-or-const-ba58b8dcde75)
+> a single identifier should only be used to represent a single concept
 
 # Constructor vs ngOnInit
 ngOnInit is part of Angular lifecycle, while constructor is part of ES6 JavaScript class.
