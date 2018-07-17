@@ -6,6 +6,12 @@
 
 ## Body
 
+# Comment channel
+Each comment is related to a single channel, which identify where it should be displayed.
+Possible values are 'live', 'alerts' (raise a Push Notification) or 'post_[HERE THE POST ID]'.
+
+On future release could be used to chat, providing 'chatroom id' as channel.
+
 # Comment model
 
 ```js
