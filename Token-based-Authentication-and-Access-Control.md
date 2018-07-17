@@ -41,11 +41,37 @@ loginUser(user) {
 ```
 
 ## Authentication service
+Putting the authentication logic in a separate service promotes a nice separation of concern between the authentication process and the storage of Auth data.
 
+This ensures that we don’t have to change the AuthPersistence Service if the authentication flow changes and allows us to easily mock Auth data in unit tests.
 
+```
+import { HttpClient } from '@angular/common/http';
+import { Injectable } from '@angular/core';
+import { Auth, AuthError } from '@models/auth.interface';
+import { ApiProvider } from '@providers/api';
 
-## API /vistors/login
-Below an example of response of meumobi REST API when authentication succeed:
+@Injectable()
+export class AuthService {
+
+  constructor(public http: HttpClient, public ApiService: ApiProvider) {
+    console.log('Hello AuthProvider Provider');
+  }
+
+  signIn(email: string, password: string): Promise<Auth | AuthError> {
+
+    return this.ApiService.login(email, password);
+  }
+
+  signOut() {}
+
+  isAuthenticated() {}
+
+}
+```
+
+## Api Service
+Our API endpoint `/vistors/login` returns below response when authentication succeed:
 
 ```
 {
@@ -66,7 +92,8 @@ If credentials are wrong the API respond with code 401 and following response:
 {"error":"invalid email or password"}
 ```
 
-# Authentication persistence
+
+# Authentication data persistence
 ## Introduction
 We need a mechanism to store Auth data we receive from the API, namely the user details (name, email) and token (X-Visitor-Token).
 Because the data will be unique across our entire application, we’ll store it in a service called AuthPersistenceService.
