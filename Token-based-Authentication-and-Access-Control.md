@@ -30,7 +30,7 @@ constructor(...) {
 }
 
 loginUser(user) {    
-    this.AuthProvider.loginUser(user.value.email, user.value.password)
+    this.AuthProvider.signIn(user.value.email, user.value.password)
     .then(response => {
       this.navCtrl.setRoot('HomePage');
     })
@@ -41,9 +41,8 @@ loginUser(user) {
 ```
 
 ## Authentication service
-Putting the authentication logic in a separate service promotes a nice separation of concern between the authentication process and the storage of Auth data.
 
-This ensures that we don’t have to change the AuthPersistence Service if the authentication flow changes and allows us to easily mock Auth data in unit tests.
+
 
 ```
 import { HttpClient } from '@angular/common/http';
@@ -92,13 +91,15 @@ If credentials are wrong the API respond with code 401 and following response:
 {"error":"invalid email or password"}
 ```
 
-
 # Authentication data persistence
 ## Introduction
 We need a mechanism to store Auth data we receive from the API, namely the user details (name, email) and token (X-Visitor-Token).
 Because the data will be unique across our entire application, we’ll store it in a service called AuthPersistenceService.
 
 Auth data are saved on device (Ionic Storgae) for persistence. As long as that informations are present, the user can be considered logged in. And, when a user needs to make a new call to REST API, that token can be used.
+
+Putting the authentication data persistence logic in a separate service promotes a nice separation of concern between the authentication process and the storage of Auth data.
+This ensures that we don’t have to change the AuthPersistence Service if the authentication flow changes and allows us to easily mock Auth data in unit tests.
 
 ## AuthPersistence Service
 
