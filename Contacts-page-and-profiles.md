@@ -17,6 +17,13 @@ Use profiles are automatically created on first login. They are filled by
 - **optional fields**, 
   - email, landlinePhone, mobilePhone, skype, address, other (edit label/value)
 
+## contacts-list
+List all ContactProfile whose isPublished == true
+
+## contact-details
+By default always show title, picture and displayName.
+Others fields are displayed only if isPublished == true.
+
 ## Search term
 the search is applied on fields displayName and title.
 
