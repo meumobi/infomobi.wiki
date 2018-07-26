@@ -96,7 +96,7 @@ If credentials are wrong the API respond with code 401 and following response:
 We need a mechanism to store Auth data we receive from the API, namely the user details (name, email) and token (X-Visitor-Token).
 Because the data will be unique across our entire application, we’ll store it in a service called AuthPersistenceService.
 
-Auth data are saved on device (Ionic Storgae) for persistence. As long as that informations are present, the user can be considered logged in. And, when a user needs to make a new call to REST API, that token can be used.
+Auth data are saved on device (Ionic Storage) for persistence. As long as that informations are present, the user can be considered logged in. And, when a user needs to make a new call to REST API, that token can be used.
 
 Putting the authentication data persistence logic in a separate service promotes a nice separation of concern between the authentication process and the storage of Auth data.
 This ensures that we don’t have to change the AuthPersistence Service if the authentication flow changes and allows us to easily mock Auth data in unit tests.
@@ -104,14 +104,96 @@ This ensures that we don’t have to change the AuthPersistence Service if the a
 ## AuthPersistence Service
 
 ```
-TODO
+export class AuthDataPersistenceService {
+  isLogged$ = new Subject<boolean>();
+
+  constructor(
+    private storage: Storage
+  ) {
+    this.hasToken()
+    .then(data => this.isLogged$.next(data));
+  }
+  
+  /**
+  * if we have token the user is loggedIn
+  * @returns {boolean}
+  */
+  private hasToken(): Promise<boolean> {
+    return this.storage.get("authData")
+    .then(
+      data => !!JSON.parse(data)
+    )
+  }
+  
+  get(): Promise<Auth> {
+    console.log("get authData on ionicStorage");
+    return this.storage.get("authData")
+    .then(data => JSON.parse(data))
+  }
 ```
 
 Notice how AuthPersistence Service is not aware of any authentication logic. It’s only responsible for storing Auth data.
 
+then on `app.component.ts`
+
+```
+  ngOnInit() {
+    this.authDataPersistenceService.isLoggedSubject.subscribe( isLogged => {
+      console.log(isLogged);
+      if (isLogged) {
+        this.rootPage = 'HomePage';
+      } 
+      if (!isLogged){
+        this.rootPage = 'LoginPage';
+      }
+    })
+  }
+
+  ngOnDestroy() {
+    this.authDataPersistenceService.isLoggedSubject.unsubscribe();
+  }
+```
+
 # Sending The User’s Token With API Requests
 
 # Route Restriction
-Protect parts of our application from unauthorized access.
+Protect parts of our application from nonauthorized access.
 
+# Retrieve user profile
+If we'd like to manage further properties of user, not related to authentication, as picture, landlineNumber, preferredLanguage, etc. we'll create a UserProfileService with following signature:
 
+```
+- create()
+- update()
+- fetchByEmail()
+- getCurrent()
+- setCurrent()
+```
+
+`app.component.ts`
+```
+public authState: Observable<AuthData>;
+..
+
+translate.setDefaultLang('en');
+this.authState = this.authDataPersistenceService.authState;
+const authObserver = this.authState.subscribe((authData: AuthData) => {
+      if (authData) {
+        userProfileService.fetchByEmail(authData.visitor.email).subscribe((userProfile: UserProfile) => {
+            if (userProfile.preferredLanguage){
+              translate.use(userProfile.preferredLanguage);          
+            }                     
+            userService.setCurrent(userProfile);
+            this.rootPage = 'HomePage';
+          } else {
+            this.rootPage = 'LoginPage';
+            authObserver.unsubscribe();
+          }
+        });
+      } else {
+        this.rootPage = 'LoginPage';  
+      }
+    });
+})
+
+```
