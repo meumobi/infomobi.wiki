@@ -1,7 +1,9 @@
 The solution manage 2 types of profile {user, desk}
 
 ## User profile
-Use profiles are automatically created on first login. They are filled by
+Use profiles are automatically created on first login.
+User.auth are the minimum properties required to signup user.
+They are filled by
 - **mandatory fields**, extracted from auth data
   - firstName, lastName, email, domain
 - **extra fields**, predefined fields editable by user on its account page
