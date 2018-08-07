@@ -5,7 +5,7 @@ cargo run --bin imageflow_server start --port 39876 --data-dir=./imageflow_data 
 ```
 
 ## Image Pipes
-###Src
+### Src
 Keeping aspect ratio
 ```html 
 <img [src]="url | imgServerUrly"/>
@@ -18,7 +18,7 @@ Updating width (512 on this example) and change de aspect to square
 ```html 
 <img [src]="url | imgServerUrly: 512: 'square'" >
 ```
-###Srcset
+### Srcset
 Keeping aspect ratio
 ```html 
 <img [srcset]="url | imgServerSrcsettify"/>
