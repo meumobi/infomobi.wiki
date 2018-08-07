@@ -5,10 +5,29 @@ cargo run --bin imageflow_server start --port 39876 --data-dir=./imageflow_data 
 ```
 
 ## Image Pipes
-
+###Src
+Keeping aspect ratio
 ```html 
-<img [src]="url | imgServerUrly" [srcset]="url | imgServerSrcsettify"/>
+<img [src]="url | imgServerUrly"/>
 ```
+Keeping aspect ratio, changing width (512 on this example)
+```html 
+<img [src]="url | imgServerUrly: 512" >
+```
+Updating width (512 on this example) and change de aspect to square
+```html 
+<img [src]="url | imgServerUrly: 512: 'square'" >
+```
+###Srcset
+Keeping aspect ratio
+```html 
+<img [srcset]="url | imgServerSrcsettify"/>
+```
+Changing the aspect to square
+```html 
+<img [src]="url | imgServerUrly: 512: 'square'" >
+```
+
 
 ## Basic commands
 Based on official [docs](https://imageresizing.net/docs/basics).  
