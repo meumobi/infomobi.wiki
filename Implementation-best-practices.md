@@ -1,3 +1,4 @@
+The aim of this doc is to precise already well-know styleguide as [Angular](https://angular.io/guide/styleguide)
 
 # Naming services
 
