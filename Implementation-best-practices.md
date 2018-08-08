@@ -34,6 +34,20 @@ this.contacts = Observable.of([
       },
 ...
 
+# Naming instance of Provider on constructor
+/* WRONG */
+private profileService: ContactsService
+
+/* OK */
+private contactsService: ContactsService
+
+# How to submit form on Angular
+/* WRONG */
+<form novalidate (ngSubmit)="onSubmit(f)" #f="ngForm">
+
+/* OK */
+<form novalidate (ngSubmit)="saveProfile(user)" #f="ngForm">
+
 
 
 
