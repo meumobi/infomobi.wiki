@@ -11,6 +11,16 @@ constructor ItemsComponent (
 ) {}
 ```
 
+```typescript
+/* WRONG */
+private profileService: ContactsService
+```
+
+```typescript
+/* OK */
+private contactsService: ContactsService
+```
+
 # [JavaScript ES6+: var, let, or const?](https://medium.com/javascript-scene/javascript-es6-var-let-or-const-ba58b8dcde75)
 > a single identifier should only be used to represent a single concept
 
@@ -34,19 +44,17 @@ this.contacts = Observable.of([
       },
 ...
 
-# Naming instance of Provider on constructor
-/* WRONG */
-private profileService: ContactsService
-
-/* OK */
-private contactsService: ContactsService
-
 # How to submit form on Angular
+
+```typescript
 /* WRONG */
 <form novalidate (ngSubmit)="onSubmit(f)" #f="ngForm">
+```
 
+```typescript
 /* OK */
 <form novalidate (ngSubmit)="saveProfile(user)" #f="ngForm">
+```
 
 
 
