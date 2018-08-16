@@ -1,3 +1,19 @@
+## Use cases
+- Item.images
+  - Source
+     - Host: meumobi;
+     - Size: 
+     - Format: 
+  - Used on screens: 
+     - Web & App: post (), post-details
+     - App: push ()
+     - Tv: tv (width: 50%, … x … px)
+  - Recommended sizes:
+...
+
+
+
+
 ## Image Pipes
 ### Src
 - Keeping aspect ratio: comments/message, post-details images
