@@ -2,8 +2,8 @@
 - Item.images
   - Source
      - Host: meumobi;
-     - Size: 
-     - Format: 
+     - Size (resolution): 
+     - Format: gif, jpg, png, webp
   - Used on screens: 
      - Web & App: post (), post-details
      - App: push ()
