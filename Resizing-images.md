@@ -53,6 +53,35 @@ Sizes were chosen based on Facebook and Twitter (web/mobile);
        - Aspect: 4x3;
        - Resolution: min1280x960 max1440x1080;
 
+- Items thumbnails (item.thumbnails):
+  - Source
+     - Host: meumobi;
+     - Format: jpg, png;
+     - Sizes:
+       - '80x60', '80x80', '139x139', '314x220'
+  - Screens:
+     - Post-list;
+  - Recommended:
+     - Post-list:
+       - Resolution: 314x220;
+
+- Medias thumbnails(item.medias.thumbnails):
+  - Source
+     - Host: meumobi;
+     - Format: jpg, png;
+     - Sizes:
+       - Youtube: 480x360;
+       - PDF: any;
+  - Screens:
+     - Post-list;
+  - Recommended:
+     - Post-list:
+       - Resolution: 314x220;
+
+
+
+ 
+
 
 ## Image Pipes
 ### Src
