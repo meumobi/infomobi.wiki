@@ -73,9 +73,9 @@ Sizes were chosen based on Facebook and Twitter (web/mobile);
        - Youtube: 480x360;
        - PDF: any;
   - Screens:
-     - Post-list;
+     - Post-details;
   - Recommended:
-     - Post-list:
+     - Post-details:
        - Resolution: 314x220;
 
 
