@@ -9,11 +9,11 @@ Sizes were chosen based on Facebook and Twitter (web/mobile);
      - Aspect: any
   - Screens:
      - TV, Contact list, Live (avatar);
-     - User Details (hires);
+     - User Details (high-resolution);
   - Recommended:
      - Aspect: square;
      - Avatar: 160x160 
-     - Hires: min400x400 max960x960;
+     - High-resolution: min400x400 max960x960;
 
 - Comment picture (comment.picture):
   - Source
@@ -21,7 +21,7 @@ Sizes were chosen based on Facebook and Twitter (web/mobile);
      - Format: jpg, png;
      - Aspect: any
   - Screens:
-     - TV (hires);
+     - TV (high-resolution);
      - Live comments with and without zoom;
   - Recommended:
      - Live comments without zoom:
@@ -40,7 +40,7 @@ Sizes were chosen based on Facebook and Twitter (web/mobile);
      - Format: jpg, png;
      - Aspect: any
   - Screens:
-     - TV (hires);
+     - TV (high-resolution);
      - Post-details gallery;
   - Recommended:
      - Post-details without zoom:
