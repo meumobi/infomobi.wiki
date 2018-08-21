@@ -1,4 +1,23 @@
 ## Use cases
+- Contact profile image:
+  - Source
+     - Host: firebase;
+     - Format: jpg, png;
+     - Aspect: any
+  - Screens:
+     - TV, Contact list, Live (avatar);
+     - User Details (hires);
+  - Recommended:
+     - Aspect: square;
+     - Avatar: 160x160; (based on facebook and twitter);
+     - Hires: min400x400 max960x960 (based on facebook and twitter);
+
+
+
+
+
+
+
 - Item.images
   - Source
      - Host: meumobi;
