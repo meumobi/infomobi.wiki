@@ -1,4 +1,7 @@
 ## Use cases
+
+Sizes were chosen based on Facebook and Twitter (web/mobile); 
+
 - Contact profile image (contact-profile.picture):
   - Source
      - Host: firebase;
@@ -9,8 +12,8 @@
      - User Details (hires);
   - Recommended:
      - Aspect: square;
-     - Avatar: 160x160 (based on facebook and twitter);
-     - Hires: min400x400 max960x960 (based on facebook and twitter);
+     - Avatar: 160x160 
+     - Hires: min400x400 max960x960;
 
 - Comment picture (comment.picture):
   - Source
@@ -31,6 +34,24 @@
        - Aspect: original;
        - Resolution: min900x900 max1200x1200;
 
+- Item images (items.images):
+  - Source
+     - Host: meumobi;
+     - Format: jpg, png;
+     - Aspect: any
+  - Screens:
+     - TV (hires);
+     - Post-details gallery;
+  - Recommended:
+     - Post-details without zoom:
+       - Aspect: 1.5;
+       - Resolution: 600x400;
+     - Post-details with zoom:
+       - Aspect: original;
+       - Resolution: min900x900 max1200x1200;
+     - TV:
+       - Aspect: 4x3;
+       - Resolution: min1280x960 max1440x1080;
 
 
 ## Image Pipes
