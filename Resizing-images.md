@@ -1,5 +1,5 @@
 ## Use cases
-- Contact profile image:
+- Contact profile image (contact-profile.picture):
   - Source
      - Host: firebase;
      - Format: jpg, png;
@@ -9,27 +9,27 @@
      - User Details (hires);
   - Recommended:
      - Aspect: square;
-     - Avatar: 160x160; (based on facebook and twitter);
+     - Avatar: 160x160 (based on facebook and twitter);
      - Hires: min400x400 max960x960 (based on facebook and twitter);
 
-
-
-
-
-
-
-- Item.images
+- Comment picture (comment.picture):
   - Source
-     - Host: meumobi;
-     - Size (resolution): 
-     - Format: gif, jpg, png, webp
-  - Used on screens: 
-     - Web & App: post (), post-details
-     - App: push ()
-     - Tv: tv (width: 50%, … x … px)
-  - Recommended sizes:
-...
-
+     - Host: firebase;
+     - Format: jpg, png;
+     - Aspect: any
+  - Screens:
+     - TV (hires);
+     - Live comments with and without zoom;
+  - Recommended:
+     - Live comments without zoom:
+       - Aspect: 1.5;
+       - Resolution: 600x400;
+     - Live comments with zoom:
+       - Aspect: original;
+       - Resolution: min900x900 max1200x1200;
+     - TV:
+       - Aspect: original;
+       - Resolution: min900x900 max1200x1200;
 
 
 
