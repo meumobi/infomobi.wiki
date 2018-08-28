@@ -1,6 +1,6 @@
 ## Problem
-Our feed items.latest return different type of items
-### articles
+Our feed [items.latest](http://meumobi.com/docs/api#toc_35) return different type of items
+### [articles](http://meumobi.com/docs/api#toc_14)
 ```ts
 export interface Post {
   _id: string,
@@ -26,12 +26,13 @@ export interface Post {
   site_id: number
 }
 ```
-### polls
+### [polls](http://meumobi.com/docs/api#toc_33)
 ```ts
 export interface Polls {
   _id: string,
   medias: Array<any>,
   parent_id: number,
+  images?: Array<any>,
   thumbnails?: Array<any>,
   title: string,
   type: string,
