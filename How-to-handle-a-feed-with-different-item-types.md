@@ -73,3 +73,12 @@ So according with item type we choose the correct component.
 - components:
   - articles
   - components  
+- pages:
+ - items-list (posts-list): show items header (id, thumb, title) and link do item-details;
+ - item-details:
+   - title
+   - images
+   - [content]
+     - articles: description, author; 
+     - polls: options, results; 
+   - comments
