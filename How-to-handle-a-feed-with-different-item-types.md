@@ -1,5 +1,5 @@
-## feed
-feed=items.latest return different type of items
+## Problem
+Our feed items.latest return different type of items
 ### articles
 ```ts
 export interface Post {
@@ -58,4 +58,17 @@ interface Vote {
 ### events
 TBD
 
-##
+## Solution
+Angular can render components dynamically. 
+So according with item type we choose the correct component. 
+
+### File Structure
+- models:
+  - items-type
+     - articles
+     - polls
+- services/providers
+  - items.service
+- components:
+  - articles
+  - components  
