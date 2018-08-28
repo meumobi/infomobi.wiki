@@ -63,7 +63,7 @@ export class UserProfile extends ContactProfile {
   firstName: string;
   lastName: string;
   email: string;
-  birthdate: BirthDate;
+  birthdate: string;
   options: Object // options: {landlinePhone: "", mobilePhone: "", skype: ""}
 
   constructor() {
