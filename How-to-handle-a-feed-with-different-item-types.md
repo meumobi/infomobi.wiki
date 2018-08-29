@@ -64,23 +64,30 @@ Angular can render components dynamically.
 So according with item type we choose the correct component. 
 
 ### File Structure
-- models:
-  - item-types
-     - articles
-     - polls
-- services/providers
-  - items:
-    - items.service
-- components:
-  - items:
+- components
+  - items
+    - articles-headline
+      - fields: title, image
+      - actions: open article-details 
+    - polls-headline
+      - fields: title, image, options/results
+      - actions: vote on options
+    - items (list)
+      - render skeleton while items were not load
+      - dynamic render polls/articles headlines
+- models
+  - items-types
     - articles
-    - polls  
-- pages:
-  - items-list (posts-list): show items header (id, thumb, title) and link do item-details;
-  - item-details:
-    - title
-    - images
-    - [content]
-      - articles: description, author; 
-      - polls: options, results; 
-    - comments
+    - polls
+- pages
+  - items-list
+    - interact with items.service
+    - items - component
+  - articles-details
+    - title, media, description, author
+    - comments - component
+- providers
+  - items
+    - items.service
+      - fetch items from api
+      - send polls votes to api
