@@ -65,7 +65,7 @@ So according with item type we choose the correct component.
 
 ### File Structure
 - models:
-  - items-type
+  - item-types
      - articles
      - polls
 - services/providers
