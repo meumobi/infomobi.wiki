@@ -69,10 +69,12 @@ So according with item type we choose the correct component.
      - articles
      - polls
 - services/providers
-  - items.service
+  - items:
+    - items.service
 - components:
-  - articles
-  - components  
+  - items:
+    - articles
+    - polls  
 - pages:
   - items-list (posts-list): show items header (id, thumb, title) and link do item-details;
   - item-details:
