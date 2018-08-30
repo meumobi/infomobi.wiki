@@ -89,5 +89,5 @@ So according with item type we choose the correct component.
 - providers
   - items
     - items.service
-      - fetch items from api
-      - send polls votes to api
+      - fetch items from api.service
+      - send polls votes to api.service
