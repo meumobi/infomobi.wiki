@@ -82,8 +82,8 @@ On items(list) we will render according with item.type.
       - when array is fulfilled it perform a loop for each item, for each item it render the properly component
 - models
   - items-types
-    - articles
-    - polls
+    - [articles](https://github.com/meumobi/ion-employee/wiki/How-to-handle-a-feed-with-different-item-types#articles)
+    - [polls](https://github.com/meumobi/ion-employee/wiki/How-to-handle-a-feed-with-different-item-types#polls)
 - pages
   - items-list
     - call items.service and pass items array to items component
