@@ -1,5 +1,7 @@
 ## Problem
-Our feed [items.latest](http://meumobi.com/docs/api#toc_35) return different type of items
+Our feed [items.latest](http://meumobi.com/docs/api#toc_35) return different type of items,
+article and polls, each one has different fields and purposes. Our goal is render a list, when according with item type we show different fields and offer different behaviors.
+Articles must show title and thumb. Polls has two versions, both have title and thumb, but ff the user not voted, it will be show the options to vote. Otherwise if he already voted, we will render the results. This behavior must be shareable to use on items-list and polls-details too.
 ### [articles](http://meumobi.com/docs/api#toc_14)
 ```ts
 export interface Post {
@@ -60,8 +62,9 @@ interface Vote {
 TBD
 
 ## Solution
-Angular can render components dynamically. 
+Angular can render components dynamically through [ComponentFactoryResolver](https://angular.io/guide/dynamic-component-loader)  
 So according with item type we choose the correct component. 
+On items(list) we will render according with item.type. 
 
 ### File Structure
 - components
@@ -72,7 +75,7 @@ So according with item type we choose the correct component.
     - polls-headline
       - fields: title, image, options/results
       - actions: vote on options
-    - items (list)
+    - **items (list)**
       - render skeleton while items were not load
       - dynamic render polls/articles headlines
 - models
@@ -86,8 +89,41 @@ So according with item type we choose the correct component.
   - articles-details
     - title, media, description, author
     - comments - component
+  - polls-details
+    - title, media, results/options - component
+    - comments - component
 - providers
   - items
     - items.service
-      - fetch items from api.service
-      - send polls votes to api.service
+      - fetch items from api.service it returns Array<Items>
+      - send polls votes to api.service it must to notify changes
+
+### ComponentFactoryResolver Example
+html
+```html
+<ng-template #target></ng-template>
+```
+ts
+```ts
+import { ComponentFactoryResolver } from '@angular/core';
+import * as types from '../types/.';
+export class Xyz{
+  @Input('data') data;
+  @ViewChild('target', { read: ViewContainerRef }) entry: ViewContainerRef;
+  constructor(
+    private componentFactoryResolver: ComponentFactoryResolver
+  ) {
+  ngOnInit() {
+    this.loadComponent();
+  }
+
+  loadComponent() {
+    this.entry.clear();
+    const className = this.data.type.charAt(0).toUpperCase() + this.data.type.substr(1) + 'Component';
+    const componentFactory = this.componentFactoryResolver.resolveComponentFactory(types[className]);
+    this.componentRef = this.entry.createComponent(componentFactory, this.entry.length, null, []);
+    (this.componentRef.instance).data = this.data;
+  }
+}
+
+```
