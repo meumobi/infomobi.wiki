@@ -95,7 +95,7 @@ On items(list) we will render according with item.type.
 - providers
   - items
     - items.service
-      - fetch items from api.service it returns Array<Items>
+      - fetch items from api.service it returns an array of Items
       - send polls votes to api.service it must to notify changes
 
 ### ComponentFactoryResolver Example
