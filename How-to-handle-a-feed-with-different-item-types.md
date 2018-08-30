@@ -70,28 +70,29 @@ On items(list) we will render according with item.type.
 - components
   - items
     - articles-headline
-      - fields: title, image
-      - actions: open article-details 
+      - it receive an article and render only the headline (title, thumb)
+      - it can call articles details page 
     - polls-headline
-      - fields: title, image, options/results
-      - actions: vote on options
+      - component who shows title and thumb
+      - if user voted == true it shows results
+      - if user voted == false it shows options and allow user to vote
+      - it is a smart componente because it directly call items.service to send votes
     - **items (list)**
-      - render skeleton while items were not load
-      - dynamic render polls/articles headlines
+      - while items array is empty it renders skeleton items
+      - when array is fulfilled it perform a loop for each item, for each item it render the properly component
 - models
   - items-types
     - articles
     - polls
 - pages
   - items-list
-    - interact with items.service
-    - items - component
+    - call items.service and pass items array to items component
   - articles-details
-    - title, media, description, author
-    - comments - component
+    - call items.service fetching articleById and use this data to render: title, media, description, author
+    - call comments.service and fetch article comments to pass to comments component
   - polls-details
-    - title, media, results/options - component
-    - comments - component
+    - call items.service fetching postById and pass the return do polls component
+    - call comments.service and fetch polls comments to pass to comments component
 - providers
   - items
     - items.service
