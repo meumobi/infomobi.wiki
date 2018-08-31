@@ -64,7 +64,7 @@ TBD
 ## Solution
 Angular can render components dynamically through [ComponentFactoryResolver](https://angular.io/guide/dynamic-component-loader)  
 So according with item type we choose the correct component. 
-On items(list) we will render according with item.type. 
+On items(list) we will render the correct component according with item.type. 
 
 ### File Structure
 - components
