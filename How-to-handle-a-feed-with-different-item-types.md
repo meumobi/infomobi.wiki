@@ -64,11 +64,13 @@ TBD
 ## Solution
 Angular can render components dynamically through [ComponentFactoryResolver](https://angular.io/guide/dynamic-component-loader)  
 So according with item type we choose the correct component. 
-On items(list) we will render the correct component according with item.type. 
+On items-headline we will render the correct component according with item.type. 
 
 ### File Structure
 - components
   - items
+    - items-headline
+      - it receives a item and render the properly component according with item.type
     - articles-headline
       - it receive an article and render only the headline (title, thumb)
       - it can call articles details page 
@@ -79,7 +81,7 @@ On items(list) we will render the correct component according with item.type.
       - it is a smart component because it directly call items.service to send votes
     - **items (list)**
       - while items array is empty it renders skeleton items
-      - when array is fulfilled it perform a loop for each item, for each item it render the properly component
+      - when array is fulfilled it perform a loop for each item and render a item-headline
 - models
   - items-types
     - [articles](https://github.com/meumobi/ion-employee/wiki/How-to-handle-a-feed-with-different-item-types#articles)
@@ -104,7 +106,7 @@ html
 ```html
 <ng-template #target></ng-template>
 ```
-ts
+itemsheadline.ts
 ```ts
 import { ComponentFactoryResolver } from '@angular/core';
 import * as types from '../types/.';
