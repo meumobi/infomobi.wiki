@@ -81,7 +81,7 @@ On items-headline we will render the correct component according with item.type.
       - it is a smart component because it directly call items.service to send votes
     - **items (list)**
       - while items array is empty it renders skeleton items
-      - when array is fulfilled it perform a loop for each item and render a item-headline
+      - when array is fulfilled it perform a loop for each item render a item-headline
 - models
   - items-types
     - [articles](https://github.com/meumobi/ion-employee/wiki/How-to-handle-a-feed-with-different-item-types#articles)
@@ -110,8 +110,8 @@ itemsheadline.ts
 ```ts
 import { ComponentFactoryResolver } from '@angular/core';
 import * as types from '../types/.';
-export class Xyz{
-  @Input('data') data;
+export class ItemsHeadlineComponent {
+  @Input('item') item;
   @ViewChild('target', { read: ViewContainerRef }) entry: ViewContainerRef;
   constructor(
     private componentFactoryResolver: ComponentFactoryResolver
@@ -122,10 +122,10 @@ export class Xyz{
 
   loadComponent() {
     this.entry.clear();
-    const className = this.data.type.charAt(0).toUpperCase() + this.data.type.substr(1) + 'Component';
+    const className = this.item.type.charAt(0).toUpperCase() + this.item.type.substr(1) + 'Component';
     const componentFactory = this.componentFactoryResolver.resolveComponentFactory(types[className]);
     this.componentRef = this.entry.createComponent(componentFactory, this.entry.length, null, []);
-    (this.componentRef.instance).data = this.data;
+    (this.componentRef.instance).data = this.item;
   }
 }
 
