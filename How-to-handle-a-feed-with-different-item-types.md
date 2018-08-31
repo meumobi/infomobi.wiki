@@ -76,7 +76,7 @@ On items(list) we will render the correct component according with item.type.
       - component who shows title and thumb
       - if user voted == true it shows results
       - if user voted == false it shows options and allow user to vote
-      - it is a smart componente because it directly call items.service to send votes
+      - it is a smart component because it directly call items.service to send votes
     - **items (list)**
       - while items array is empty it renders skeleton items
       - when array is fulfilled it perform a loop for each item, for each item it render the properly component
