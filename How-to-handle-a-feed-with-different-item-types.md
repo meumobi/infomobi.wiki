@@ -84,7 +84,7 @@ On item-headline we will render the correct component according with item.type.
       - while items array is empty it renders skeleton items
       - when array is fulfilled it perform a loop for each item render a item-headline
 - models
-  - items-types
+  - itemstypes
     - [articles](https://github.com/meumobi/ion-employee/wiki/How-to-handle-a-feed-with-different-item-types#articles)
     - [polls](https://github.com/meumobi/ion-employee/wiki/How-to-handle-a-feed-with-different-item-types#polls)
 - pages
