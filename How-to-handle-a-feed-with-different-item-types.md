@@ -93,7 +93,7 @@ On items-headline we will render the correct component according with item.type.
     - call items.service fetching articleById and use this data to render: title, media, description, author
     - call comments.service and fetch article comments to pass to comments component
   - polls-details
-    - call items.service fetching postById and pass the return do polls component
+    - call items.service fetching postById and pass the return to polls component
     - call comments.service and fetch polls comments to pass to comments component
 - providers
   - items
@@ -122,6 +122,7 @@ export class ItemsHeadlineComponent {
 
   loadComponent() {
     this.entry.clear();
+    //our dyn components names follow this rule: Name + Component. i.e. AnniversariesComponent, PollsComponent. 
     const className = this.item.type.charAt(0).toUpperCase() + this.item.type.substr(1) + 'Component';
     const componentFactory = this.componentFactoryResolver.resolveComponentFactory(types[className]);
     this.componentRef = this.entry.createComponent(componentFactory, this.entry.length, null, []);
