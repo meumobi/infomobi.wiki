@@ -64,12 +64,12 @@ TBD
 ## Solution
 Angular can render components dynamically through [ComponentFactoryResolver](https://angular.io/guide/dynamic-component-loader)  
 So according with item type we choose the correct component. 
-On items-headline we will render the correct component according with item.type. 
+On item-headline we will render the correct component according with item.type. 
 
 ### File Structure
 - components
   - items
-    - items-headline
+    - item-headline
       - it receives a item and render the properly component according with item.type
     - articles
       - it receive an article and render only the headline (title, thumb)
@@ -106,11 +106,11 @@ html
 ```html
 <ng-template #target></ng-template>
 ```
-itemsheadline.ts
+itemheadline.ts
 ```ts
 import { ComponentFactoryResolver } from '@angular/core';
 import * as types from '../types/.';
-export class ItemsHeadlineComponent {
+export class ItemHeadlineComponent {
   @Input('item') item;
   @ViewChild('target', { read: ViewContainerRef }) entry: ViewContainerRef;
   constructor(
