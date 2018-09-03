@@ -87,7 +87,7 @@ On items-headline we will render the correct component according with item.type.
     - [articles](https://github.com/meumobi/ion-employee/wiki/How-to-handle-a-feed-with-different-item-types#articles)
     - [polls](https://github.com/meumobi/ion-employee/wiki/How-to-handle-a-feed-with-different-item-types#polls)
 - pages
-  - items-list
+  - items
     - call items.service and pass items array to items component
   - articles-details
     - call items.service fetching articleById and use this data to render: title, media, description, author
