@@ -2,12 +2,10 @@
 Our feed [items.latest](http://meumobi.com/docs/api#toc_35) return different type of items,
 article and polls, each one has different fields and purposes. Our goal is render a list, when according with item type we show different fields and offer different behaviors.
 
-### [articles](http://meumobi.com/docs/api#toc_14)
 ```ts
-export interface Post {
+export interface Item {  
   _id: string,
-  author: string,
-  description: string,
+
   images?: Array<any>,
   link: string,
   medias: Array<any>,
@@ -25,27 +23,15 @@ export interface Post {
   notification_id: string,
   order: number,
   published: number,
-  site_id: number
+  site_id: number  
 }
-```
-### [polls](http://meumobi.com/docs/api#toc_33)
-```ts
-export interface Polls {
-  _id: string,
-  medias: Array<any>,
-  parent_id: number,
-  images?: Array<any>,
-  thumbnails?: Array<any>,
-  title: string,
-  type: string,
-  created: number,
-  groups: Array<any>,
-  guid: string,
-  is_published?: boolean,
-  modified: number,
-  order: number,
-  published: number,
-  site_id: number,
+
+export interface Articles extends Item {
+  author: string,
+  description: string,
+}
+
+export interface Polls extends Item {
   end_date: number,
   multiple_choices: boolean,
   options: Array<string>,
@@ -58,8 +44,6 @@ interface Vote {
   timestamp: number
 }
 ```
-### events
-TBD
 
 ## Solution
 Angular can render components dynamically through [ComponentFactoryResolver](https://angular.io/guide/dynamic-component-loader)  
@@ -107,27 +91,43 @@ html
 ```html
 <ng-template #target></ng-template>
 ```
-itemheadline.ts
+item-headline.ts
 ```ts
-import { ComponentFactoryResolver } from '@angular/core';
-import * as types from '../types/.';
-export class ItemHeadlineComponent {
-  @Input('item') item;
+import { ComponentFactoryResolver, ViewChild, ViewContainerRef, OnInit, OnDestroy } from '@angular/core';
+import { Component, Input } from '@angular/core';
+import * as types from '../types';
+
+@Component({
+  selector: 'item-headline',
+  templateUrl: 'item-headline.html'
+})
+export class ItemHeadlineComponent implements OnInit, OnDestroy {
+  @Input ('item') item; 
   @ViewChild('target', { read: ViewContainerRef }) entry: ViewContainerRef;
+  componentRef: any;
+  text: string;
+
   constructor(
     private componentFactoryResolver: ComponentFactoryResolver
-  ) {
+  ) {}
   ngOnInit() {
+    console.log(this.item);
     this.loadComponent();
+  }
+  ngOnDestroy() {
+    this.componentRef.destroy(); 
+  }
+
+  getComponentName(name: string) {
+    return name.charAt(0).toUpperCase() + name.substr(1) + 'Component';
   }
 
   loadComponent() {
     this.entry.clear();
-    //our dyn components names follow this rule: Name + Component. i.e. AnniversariesComponent, PollsComponent. 
-    const className = this.item.type.charAt(0).toUpperCase() + this.item.type.substr(1) + 'Component';
+    const className = this.getComponentName(this.item.type);
     const componentFactory = this.componentFactoryResolver.resolveComponentFactory(types[className]);
-    this.componentRef = this.entry.createComponent(componentFactory, this.entry.length, null, []);
-    (this.componentRef.instance).data = this.item;
+    this.componentRef = this.entry.createComponent(componentFactory, this.entry.length, null);
+    (this.componentRef.instance).item = this.item;
   }
 }
 
