@@ -71,14 +71,15 @@ On item-headline we will render the correct component according with item.type.
   - items
     - item-headline
       - it receives a item and render the properly component according with item.type
-    - articles
-      - it receive an article and render only the headline (title, thumb)
-      - it can call articles details page 
-    - polls
-      - component who shows title and thumb
-      - if user voted == true it shows results
-      - if user voted == false it shows options and allow user to vote
-      - it is a smart component because it directly call items.service to send votes
+    - types
+      - articles
+        - it receive an article and render only the headline (title, thumb)
+        - it can call articles details page 
+      - polls
+        - component who shows title and thumb
+        - if user voted == true it shows results
+        - if user voted == false it shows options and allow user to vote
+        - it is a smart component because it directly call items.service to send votes
     - **items-list**
       - while items array is empty it renders skeleton items
       - when array is fulfilled it perform a loop for each item render a item-headline
