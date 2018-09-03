@@ -1,7 +1,7 @@
 ## Problem
 Our feed [items.latest](http://meumobi.com/docs/api#toc_35) return different type of items,
 article and polls, each one has different fields and purposes. Our goal is render a list, when according with item type we show different fields and offer different behaviors.
-Articles must show title and thumb. Polls has two versions, both have title and thumb, but ff the user not voted, it will be show the options to vote. Otherwise if he already voted, we will render the results. This behavior must be shareable to use on items-list and polls-details too.
+
 ### [articles](http://meumobi.com/docs/api#toc_14)
 ```ts
 export interface Post {
