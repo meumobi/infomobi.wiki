@@ -79,7 +79,7 @@ On items-headline we will render the correct component according with item.type.
       - if user voted == true it shows results
       - if user voted == false it shows options and allow user to vote
       - it is a smart component because it directly call items.service to send votes
-    - **items (list)**
+    - **items-list**
       - while items array is empty it renders skeleton items
       - when array is fulfilled it perform a loop for each item render a item-headline
 - models
@@ -88,7 +88,7 @@ On items-headline we will render the correct component according with item.type.
     - [polls](https://github.com/meumobi/ion-employee/wiki/How-to-handle-a-feed-with-different-item-types#polls)
 - pages
   - items
-    - call items.service and pass items array to items component
+    - call items.service and pass items array to items-list component
   - articles-details
     - call items.service fetching articleById and use this data to render: title, media, description, author
     - call comments.service and fetch article comments to pass to comments component
