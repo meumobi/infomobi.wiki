@@ -71,10 +71,10 @@ On items-headline we will render the correct component according with item.type.
   - items
     - items-headline
       - it receives a item and render the properly component according with item.type
-    - articles-headline
+    - articles
       - it receive an article and render only the headline (title, thumb)
       - it can call articles details page 
-    - polls-headline
+    - polls
       - component who shows title and thumb
       - if user voted == true it shows results
       - if user voted == false it shows options and allow user to vote
