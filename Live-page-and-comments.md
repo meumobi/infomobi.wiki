@@ -8,7 +8,7 @@
 
 # Comment channel
 Each comment is related to a single channel, which identify where it should be displayed.
-Possible values are 'live', 'alerts' (raise a Push Notification) or 'post_[HERE THE POST ID]'.
+Possible values are 'live', 'alerts' (raise a Push Notification) or 'item_[HERE THE ITEM ID]'.
 
 On future release could be used to chat, providing 'chatroom id' as channel.
 
@@ -39,7 +39,7 @@ export class Comment {
 ```
 
 ## Picture
-Could be clickable if user.picture (live-comment or post-comment for example), and lead to user profile.
+Could be clickable if user.picture (live-comment or item-comment for example), and lead to user profile.
 
 ## Title
 
@@ -49,7 +49,7 @@ Except if title equals user.displayName, need to be translated.
 Is an Object who keeps the specific information about the comments. On Anniversaries for example, it contains a list of contacts.
 
 ## Type
-Setting the comment type, ex.: {'anniversaries', 'live-comment', 'post-comment','ranking'}
+Setting the comment type, ex.: {'anniversaries', 'message','ranking'}
 
 Each type uses a different component, so according with the field value we render the correctly component. Ex: type=Message => MessageComponent, type=Anniversaries => AnniversariesComponent.
 
@@ -61,7 +61,7 @@ Each type uses a different component, so according with the field value we rende
  export interface Message {
   author: Contact,
   description: string,
-  postDetails: {
+  itemDetails: {
     title: string,
     id: string
   }
@@ -103,4 +103,4 @@ Any comment could be deleted by user.admin or its author
 
 # Comment models
 
-On `./src/models/comment-types/` folder add one file per type (`anniversaries.ts`, `post-comment.ts`, etc.)
+On `./src/models/comment-types/` folder add one file per type (`anniversaries.ts`, `message.ts`, etc.)
