@@ -57,6 +57,5 @@ this.contacts = Observable.of([
 <form novalidate (ngSubmit)="saveProfile(user)" #f="ngForm">
 ```
 
-
-
-
+# Furthermore 
+- [Understanding why Semantic HTML is important, as told by TypeScript](https://medium.com/@mandy.michael/understanding-why-semantic-html-is-important-as-told-by-typescript-bd71ad41e6c4)
