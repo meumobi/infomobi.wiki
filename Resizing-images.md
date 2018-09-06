@@ -12,8 +12,10 @@ Sizes were chosen based on Facebook and Twitter (web/mobile);
      - User Details (high-resolution);
   - Recommended:
      - Aspect: square;
-     - Avatar: 160x160 
-     - High-resolution: min400x400 max960x960;
+     - Avatar: 160x160   
+    [https://imageflow.meumobi.com/firebase/GNcF?width=160&height=160&mode=crop](https://imageflow.meumobi.com/firebase/GNcF?width=160&height=160&mode=crop)
+     - High-resolution: min400x400 max960x960;  
+    [https://imageflow.meumobi.com/firebase/GNcF?width=400&height=400&mode=crop](https://imageflow.meumobi.com/firebase/GNcF?width=400&height=400&mode=crop)
 
 - Comment picture (comment.picture):
   - Source
@@ -26,13 +28,16 @@ Sizes were chosen based on Facebook and Twitter (web/mobile);
   - Recommended:
      - Live comments without zoom:
        - Aspect: 1.5;
-       - Resolution: 600x400;
+       - Resolution: 600x400;  
+       [https://imageflow.meumobi.com/firebase/GNcF?width=600&height=400&mode=crop](https://imageflow.meumobi.com/firebase/GNcF?width=600&height=400&mode=crop)
      - Live comments with zoom:
        - Aspect: original;
-       - Resolution: min900x900 max1200x1200;
+       - Resolution: min900x900 max1200x1200;  
+       [https://imageflow.meumobi.com/firebase/GNcF?width=900](https://imageflow.meumobi.com/firebase/GNcF?width=900)
      - TV:
-       - Aspect: original;
-       - Resolution: min900x900 max1200x1200;
+       - Aspect: 1.5;
+       - Resolution: min900x600 max1200x800;  
+       [https://imageflow.meumobi.com/firebase/GNcF?width=900&height=600&mode=crop](https://imageflow.meumobi.com/firebase/GNcF?width=900&height=600&mode=crop)
 
 - Item images (items.images):
   - Source
@@ -45,13 +50,16 @@ Sizes were chosen based on Facebook and Twitter (web/mobile);
   - Recommended:
      - Post-details without zoom:
        - Aspect: 1.5;
-       - Resolution: 600x400;
+       - Resolution: 600x400;  
+       [https://imageflow.meumobi.com/firebase/GNcF?width=600&height=400&mode=crop](https://imageflow.meumobi.com/firebase/GNcF?width=600&height=400&mode=crop)
      - Post-details with zoom:
        - Aspect: original;
-       - Resolution: min900x900 max1200x1200;
+       - Resolution: min900x900 max1200x1200;  
+       [https://imageflow.meumobi.com/firebase/GNcF?width=900](https://imageflow.meumobi.com/firebase/GNcF?width=900)
      - TV:
-       - Aspect: 4x3;
-       - Resolution: min1280x960 max1440x1080;
+       - Aspect: 1.5;
+       - Resolution: min1200x900 max1440x960;  
+       [https://imageflow.meumobi.com/firebase/GNcF?width=1440&height=960&mode=crop](https://imageflow.meumobi.com/firebase/GNcF?width=1440&height=960&mode=crop)
 
 - Items thumbnails (item.thumbnails):
   - Source
