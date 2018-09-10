@@ -1,8 +1,8 @@
 ## Use cases
 
-Sizes were chosen based on Facebook and Twitter (web/mobile); 
+Sizes were chosen based on Facebook and Twitter (web/mobile);
 
-- Contact profile image (contact-profile.picture):
+### Contact profile image (contact-profile.picture)
   - Source
      - Host: firebase;
      - Format: jpg, png;
@@ -17,7 +17,7 @@ Sizes were chosen based on Facebook and Twitter (web/mobile);
      - High-resolution: min400x400 max960x960;  
     [https://imageflow.meumobi.com/firebase/GNcF?width=400&height=400&mode=crop](https://imageflow.meumobi.com/firebase/GNcF?width=400&height=400&mode=crop)
 
-- Comment picture (comment.picture):
+### Comment picture (comment.picture):
   - Source
      - Host: firebase;
      - Format: jpg, png;
@@ -39,7 +39,7 @@ Sizes were chosen based on Facebook and Twitter (web/mobile);
        - Resolution: min900x600 max1200x800;  
        [https://imageflow.meumobi.com/firebase/GNcF?width=900&height=600&mode=crop](https://imageflow.meumobi.com/firebase/GNcF?width=900&height=600&mode=crop)
 
-- Item images (items.images):
+### Item images (items.images):
   - Source
      - Host: meumobi;
      - Format: jpg, png;
@@ -61,7 +61,7 @@ Sizes were chosen based on Facebook and Twitter (web/mobile);
        - Resolution: min1200x900 max1440x960;  
        [https://imageflow.meumobi.com/firebase/GNcF?width=1440&height=960&mode=crop](https://imageflow.meumobi.com/firebase/GNcF?width=1440&height=960&mode=crop)
 
-- Items thumbnails (item.thumbnails):
+### Items thumbnails (item.thumbnails):
   - Source
      - Host: meumobi;
      - Format: jpg, png;
@@ -73,7 +73,7 @@ Sizes were chosen based on Facebook and Twitter (web/mobile);
      - Post-list:
        - Resolution: 314x220;
 
-- Medias thumbnails(item.medias.thumbnails):
+### Medias thumbnails(item.medias.thumbnails):
   - Source
      - Host: meumobi;
      - Format: jpg, png;
@@ -86,10 +86,9 @@ Sizes were chosen based on Facebook and Twitter (web/mobile);
      - Post-details:
        - Resolution: 314x220;
 
+### File upload
 
-
- 
-
+![File provider](https://www.evernote.com/l/APWNpvBXtvxCSJ0r8puVW9wCWhIta2D2a08B/image.png)
 
 ## Image Pipes
 ### Src
