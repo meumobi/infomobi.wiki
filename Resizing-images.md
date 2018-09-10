@@ -50,6 +50,7 @@ screen sizes considered: 800, 1024, 2048
 For each screen size we'll define an img size: small, medium and large. 
 For example comment.picture will use following sizes 600, 900, 1200 for resp. small, medium and large screens.
 
+```
 <img srcset="
     elva-fairy-600w.jpg 600w,
     elva-fairy-900w.jpg 900w,
@@ -59,6 +60,7 @@ For example comment.picture will use following sizes 600, 900, 1200 for resp. sm
     (max-width: 1024px) 900px,
     1200px"
   src="elva-fairy-900w.jpg" alt="Elva dressed as a fairy" />
+```
 
 ### Item images (items.images):
   - Source
