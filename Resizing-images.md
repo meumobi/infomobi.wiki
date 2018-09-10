@@ -1,6 +1,8 @@
 ## Use cases
 
-Sizes were chosen based on Facebook and Twitter (web/mobile);
+Sizes were chosen based on Facebook and Twitter (web/mobile); 
+
+> Details benchmark (screenshots, sizes of img, etc.)
 
 ### Contact profile image (contact-profile.picture)
   - Source
