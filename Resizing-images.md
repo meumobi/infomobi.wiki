@@ -41,6 +41,25 @@ Sizes were chosen based on Facebook and Twitter (web/mobile);
        - Resolution: min900x600 max1200x800;  
        [https://imageflow.meumobi.com/firebase/GNcF?width=900&height=600&mode=crop](https://imageflow.meumobi.com/firebase/GNcF?width=900&height=600&mode=crop)
 
+
+Resolution: 
+- phone: 600x400
+- TV: min900x600 max1200x800;
+
+screen sizes considered: 800, 1024, 2048
+For each screen size we'll define an img size: small, medium and large. 
+For example comment.picture will use following sizes 600, 900, 1200 for resp. small, medium and large screens.
+
+<img srcset="
+    elva-fairy-600w.jpg 600w,
+    elva-fairy-900w.jpg 900w,
+    elva-fairy-1200w.jpg 1200w"
+  sizes="
+    (max-width: 800px) 600px,
+    (max-width: 1024px) 900px,
+    1200px"
+  src="elva-fairy-900w.jpg" alt="Elva dressed as a fairy" />
+
 ### Item images (items.images):
   - Source
      - Host: meumobi;
