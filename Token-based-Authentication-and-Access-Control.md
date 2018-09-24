@@ -42,7 +42,7 @@ loginUser(user) {
 
 ## Authentication service
 
-
+The Authentication service act as gateway between controller and api Service.
 
 ```
 import { HttpClient } from '@angular/common/http';
@@ -157,7 +157,7 @@ then on `app.component.ts`
 # Sending The User’s Token With API Requests
 
 # Route Restriction
-Protect parts of our application from nonauthorized access.
+Protect parts of our application from non authorized access.
 
 # Retrieve user profile
 If we'd like to manage further properties of user, not related to authentication, as picture, landlineNumber, preferredLanguage, etc. we'll create a UserProfileService with following signature:
