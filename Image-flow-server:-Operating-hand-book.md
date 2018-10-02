@@ -9,7 +9,7 @@ Cache dir
 ```bash
 /root/imageflow/imageflow_server/imageflow_data
 ```
-
+I couldn't find how to manage cache, but checking imageflow_data it only uses 250mb 
 
 ## Basic commands
 Based on official [docs](https://imageresizing.net/docs/basics).  
