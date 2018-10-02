@@ -3,6 +3,14 @@ To run the imageflow server
 ```bash
 cargo run --bin imageflow_server start --port 39876 --data-dir=./imageflow_data --mount /meumobi/:ir4_http:https:://meumobi.com/uploads/ --mount /firebase/:ir4_http:https:://infomobi.page.link/
 ```
+
+## Cache
+Cache dir 
+```bash
+/root/imageflow/imageflow_server/imageflow_data
+```
+
+
 ## Basic commands
 Based on official [docs](https://imageresizing.net/docs/basics).  
 You can set bounds for an image with the width and/or height commands. How those bounds are interpreted is determined by the mode command. If only width or height is specified, aspect ratio is maintained.
