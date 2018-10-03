@@ -20,6 +20,10 @@ Zoom [retail res](https://firebasestorage.googleapis.com/v0/b/ion-employee-int.a
   - Screens:
      - TV, Contact list, Live (avatar);
      - User Details (high-resolution);
+  - References:
+    - Twitter (avatar): thumb 200x200, raw/retail 400x400
+    - Facebook - mobile (avatar): thumb 50x50, raw/retail 320x320
+    - Facebook - desktop (avatar): thumb 160x160, raw/retail 960x960
   - Recommended:
      - Aspect: square;
      - Avatar: 160x160   
