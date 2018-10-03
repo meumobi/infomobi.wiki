@@ -11,6 +11,9 @@ They are filled by
 - **optional fields**, 
   - landlinePhone, mobilePhone, skype, other (edit label/value)
 
+### User profile vs App settings
+Sometimes it could not be obvious if a property is related to user profile or app settings, for ex. Notification or Preferred language. A good check it to define if the property is cross devices or not, user can silence notification on a specific device (App Settings), does it make sense to select different language on 2 devices ? maybe not (User profile).
+
 ## Desk profile
 - **mandatory fields**
   - displayName, domain
