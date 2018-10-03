@@ -3,6 +3,18 @@
 Sizes were chosen based on Facebook and Twitter (web/mobile); 
 
 > Details benchmark (screenshots, sizes of img, etc.)
+### Twitter 
+#### Profile Picture
+Thumb (200x200)
+![](https://firebasestorage.googleapis.com/v0/b/ion-employee-int.appspot.com/o/Sem%20Ti%CC%81tulo%203.png?alt=media&token=d22df247-b3ba-4409-a3aa-cc37bf9640ff)
+Retail (400x400)
+![](https://firebasestorage.googleapis.com/v0/b/ion-employee-int.appspot.com/o/Sem%20Ti%CC%81tulo%204.png?alt=media&token=de58e34b-a1a0-40e7-b935-ce007b79ac51)
+#### Post Image
+Timeline (900x600)  
+![](https://firebasestorage.googleapis.com/v0/b/ion-employee-int.appspot.com/o/Sem%20Ti%CC%81tulo%201.png?alt=media&token=9cb91959-943e-47e4-836a-667e192d90c8)
+Zoom (retail res)
+![](https://firebasestorage.googleapis.com/v0/b/ion-employee-int.appspot.com/o/Sem%20Ti%CC%81tulo%202.png?alt=media&token=cd91bd86-d590-4ee3-aa97-485744603001)
+
 
 ### Contact profile image (contact-profile.picture)
   - Source
