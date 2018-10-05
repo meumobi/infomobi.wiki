@@ -39,6 +39,11 @@ Zoom [retail res](https://firebasestorage.googleapis.com/v0/b/ion-employee-int.a
   - Screens:
      - TV (high-resolution);
      - Live comments with and without zoom;
+  - References:
+    - Twitter - mobile (image): timeline 600x400, zoom raw/retail
+    - Twitter - desktop (image): timeline 900x600, zoom raw/retail
+    - Facebook - mobile (image): timeline 375w, zoom raw/retail
+    - Facebook - desktop (image): timeline 500w, zoom raw/retail
   - Recommended:
      - Live comments without zoom:
        - Aspect: 1.5;
