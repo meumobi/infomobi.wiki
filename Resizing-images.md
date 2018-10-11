@@ -106,25 +106,32 @@ For example comment.picture will use following sizes 600, 900, 1200 for resp. sm
      - Host: meumobi;
      - Format: jpg, png;
      - Sizes:
-       - '80x60', '80x80', '139x139', '314x220'
+       - IMG: meumobi - '80x60', '80x80', '139x139', '314x220';
+       - YOUTUBE: yt servers - '"120x90", "320x180", "480x360", "640x480", "1920x1080";
+       - PDF: meumobi "1191x1684","1190x1683","1920x1080","1080x1560","1224x1584","1587x2245","1608x2276" ...
+  - References: 
+    - Twitter - mobile (image): timeline 600x400, zoom raw/retail
   - Screens:
      - Post-list;
   - Recommended:
      - Post-list:
-       - Resolution: 314x220;
+       - Resolution: 600x400;
 
 ### Medias thumbnails(item.medias.thumbnails):
+  - References:
+     - Twitter (avatar): thumb 200x200, raw/retail 400x400
   - Source
      - Host: meumobi;
      - Format: jpg, png;
      - Sizes:
-       - Youtube: 480x360;
-       - PDF: any;
+       - IMG: meumobi - '80x60', '80x80', '139x139', '314x220';
+       - YOUTUBE: yt servers - '"120x90", "320x180", "480x360", "640x480", "1920x1080";
+       - PDF: meumobi "1191x1684","1190x1683","1920x1080","1080x1560","1224x1584","1587x2245","1608x2276" ...
   - Screens:
      - Post-details;
   - Recommended:
      - Post-details:
-       - Resolution: 314x220;
+       - Resolution: 400x400;
 
 ### File upload
 
