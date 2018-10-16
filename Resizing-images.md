@@ -13,6 +13,7 @@ Zoom [retail res](https://firebasestorage.googleapis.com/v0/b/ion-employee-int.a
 
 
 ### Contact profile image (contact-profile.picture)
+ #### Component img-avatar
   - Source
      - Host: firebase;
      - Format: jpg, png;
@@ -32,6 +33,7 @@ Zoom [retail res](https://firebasestorage.googleapis.com/v0/b/ion-employee-int.a
     [https://imageflow.meumobi.com/firebase/GNcF?width=400&height=400&mode=crop](https://imageflow.meumobi.com/firebase/GNcF?width=400&height=400&mode=crop)
 
 ### Comment picture (comment.picture):
+  #### Component img-content
   - Source
      - Host: firebase;
      - Format: jpg, png;
@@ -80,6 +82,7 @@ For example comment.picture will use following sizes 600, 900, 1200 for resp. sm
 ```
 
 ### Item images (items.images):
+  #### Component img-content
   - Source
      - Host: meumobi;
      - Format: jpg, png;
@@ -102,6 +105,7 @@ For example comment.picture will use following sizes 600, 900, 1200 for resp. sm
        [https://imageflow.meumobi.com/firebase/GNcF?width=1440&height=960&mode=crop](https://imageflow.meumobi.com/firebase/GNcF?width=1440&height=960&mode=crop)
 
 ### Items thumbnails (item.thumbnails):
+  #### Component img-content
   - Source
      - Host: meumobi;
      - Format: jpg, png;
@@ -118,6 +122,7 @@ For example comment.picture will use following sizes 600, 900, 1200 for resp. sm
        - Resolution: 600x400;
 
 ### Medias thumbnails(item.medias.thumbnails):
+  #### Component img-thumbnail
   - References:
      - Twitter (avatar): thumb 200x200, raw/retail 400x400
   - Source
