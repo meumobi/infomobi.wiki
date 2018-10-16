@@ -10,6 +10,7 @@
 
 - anniversaries component;
 - message component;
+- contact-headeline component;
 
 
 ### References:
@@ -28,6 +29,48 @@
   - host: firebase;
   - format: jpg, png;
   - aspect: any;
+
+
+
+
+## img-profile
+```html
+<img-profile [src]=""></img-profile>
+```
+- src
+  - from:  https://infomobi.page.link/[imgName]
+  - to:  https://imageflow.meumobi.com/firebase/[imgName]?width=400&height=400&mode=crop&scale=both&format=jpg
+
+- srcset
+  - from:  https://infomobi.page.link/[imgName]
+  - to:  
+    https://imageflow.meumobi.com/firebase/[imgName]?width=400&height=400&mode=crop&scale=both&format=jpg 800w
+    https://imageflow.meumobi.com/firebase/[imgName]?width=600&height=600&mode=crop&scale=both&format=jpg 1024w
+    https://imageflow.meumobi.com/firebase/[imgName]?width=800&height=800&mode=crop&scale=both&format=jpg 2048w
+
+###  Used on
+
+- user-deatils component;
+- message component;
+
+
+### References:
+  - twitter (avatar): thumbnail 200x200, raw 400x400;
+  - facebook - mobile (avatar): thumb 50x50, raw/retail 320x320;
+  - facebook - desktop (avatar): thumb 160x160, raw 960x960;
+
+### Recommendation:
+  - resolution: 160x160;
+  - aspect: square;
+
+### Use cases
+
+#### contact-profile.picture
+- source:
+  - host: firebase;
+  - format: jpg, png;
+  - aspect: any;
+
 
 ## img-content
 ```html
@@ -79,5 +122,48 @@
 #### items.thumbnails
 - source:
   - host: meumobi;
+  - format: jpg, png;
+  - aspect: any;
+
+## img-thumbnail
+```html
+<img-thumbnail [src]=""></img-thumbnail>
+```
+- src
+  - from:  https://infomobi.page.link/[imgName]
+  - to:  https://imageflow.meumobi.com/firebase/[imgName]?width=200&height=200&mode=crop&scale=both&format=jpg
+
+###  Used on
+
+- medium-details component;
+- user-form page;
+- desk-form page;
+
+### References:
+  - twitter (avatar): thumbnail 200x200, raw 400x400;
+  - facebook - mobile (avatar): thumb 50x50, raw/retail 320x320;
+  - facebook - desktop (avatar): thumb 160x160, raw 960x960;
+
+### Recommendation:
+  - resolution: 200x200;
+  - aspect: square;
+
+### Use cases
+
+#### items.medias.thumbnails
+- source:
+  - host: meumobi;
+  - format: jpg, png;
+  - aspect: any;
+
+#### user-profile.picture
+- source:
+  - host: firebase;
+  - format: jpg, png;
+  - aspect: any;
+
+#### desk-profile.picture
+- source:
+  - host: firebase;
   - format: jpg, png;
   - aspect: any;
