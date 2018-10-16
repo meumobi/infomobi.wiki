@@ -8,9 +8,12 @@
 
 ###  Used on
 
-- anniversaries component;
-- message component;
-- contact-headeline component;
+- anniversaries component;  
+![anniversaries](https://www.evernote.com/shard/s684/sh/a70c6f88-3acc-40e6-93df-3606c709936d/0048c647f0c87b8ff4b9193013b6f731/res/f8794313-e959-46a1-840a-da0568e23d77/image.png)
+- message component;  
+![message](https://www.evernote.com/shard/s684/sh/a70c6f88-3acc-40e6-93df-3606c709936d/0048c647f0c87b8ff4b9193013b6f731/res/5795a264-203b-4a73-8b05-0f14e8a333e5/image.png)
+- contact-headline component;  
+![contact](https://www.evernote.com/shard/s684/sh/a70c6f88-3acc-40e6-93df-3606c709936d/0048c647f0c87b8ff4b9193013b6f731/res/a935da56-157c-46d4-b7da-d8a72a6b1561/image.png)
 
 
 ### References:
@@ -90,8 +93,11 @@
 ###  Used on
 
 - anniversaries component;
+![anniversaries](https://www.evernote.com/shard/s684/sh/a70c6f88-3acc-40e6-93df-3606c709936d/0048c647f0c87b8ff4b9193013b6f731/res/f00824bf-cfa0-4c65-92a0-d595208b6c24/image.png)
 - message component;
+![message](https://www.evernote.com/shard/s684/sh/a70c6f88-3acc-40e6-93df-3606c709936d/0048c647f0c87b8ff4b9193013b6f731/res/435b7163-9d88-422e-b184-d17a46293ef2/image.png)
 - articles component;
+
 - polls component;
 - article-details page;
 
