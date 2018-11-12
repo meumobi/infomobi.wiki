@@ -11,7 +11,9 @@ Cache dir
 ```bash
 /root/imageflow/imageflow_server/imageflow_data
 ```
-I couldn't find how to manage cache, but checking imageflow_data it only uses 250mb 
+According with this [issue](https://github.com/imazen/imageflow/issues/204)
+> At the moment, you would want to use your web server's disk cache for production use. Both IIS and NGINX offer one.
+
 
 ## Basic commands
 Official [docs](https://imageresizing.net/docs/basics).  
