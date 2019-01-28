@@ -3,7 +3,7 @@
 ## Server
 To run the imageflow server
 ```bash
-$ cargo run --bin imageflow_server start --port 39876 --data-dir=./imageflow_data --mount /meumobi/:ir4_http:https:://meumobi.com/uploads/ --mount /firebase/:ir4_http:https:://infomobi.page.link/  --mount /int-firebase/:ir4_http:https:://intinfomobi.page.link/ & &
+$ cargo run --bin imageflow_server start --port 39876 --data-dir=./imageflow_data --mount /meumobi/:ir4_http:https:://meumobi.com/uploads/ --mount /firebase/:ir4_http:https:://infomobi.page.link/  --mount /int-firebase/:ir4_http:https:://intinfomobi.page.link/ 
 ```
 
 ## Cache
