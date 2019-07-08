@@ -4,7 +4,7 @@
 To run the imageflow server
 on `imageflow/imageflow_server`
 ```bash
-$ cargo run --bin imageflow_server --release start --port 39876 --data-dir=./imageflow_data --mount /meumobi/:ir4_http:https:://meumobi.com/uploads/ --mount /firebase/:ir4_http:https:://infomobi.page.link/  --mount /int-firebase/:ir4_http:https:://intinfomobi.page.link/ &
+$ sudo cargo run --bin imageflow_server --release start --port 39876 --data-dir=./imageflow_data --mount /meumobi/:ir4_http:https:://meumobi.com/uploads/ --mount /firebase/:ir4_http:https:://infomobi.page.link/  --mount /int-firebase/:ir4_http:https:://intinfomobi.page.link/ > /var/log/imageflow.log &
 ```
 
 ### Upgrade Version
