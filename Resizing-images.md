@@ -91,6 +91,11 @@ For example comment.picture will use following sizes 600, 900, 1200 for resp. sm
      - TV (high-resolution);
      - Post-details gallery;
   - Recommended:
+     - Original File to Upload:
+       - min width: 1200px;
+       - min height: 800px;
+       - if width>1200:
+         - min-height = width/1.5
      - Post-details without zoom:
        - Aspect: 1.5;
        - Resolution: 600x400;  
